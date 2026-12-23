@@ -1,0 +1,10 @@
+{
+  "name": "abyssal-reef",
+  "displayName": "Abyssal Reef",
+  "description": "Eye-friendly midnight ocean dark theme with calm abyssal blue surfaces, soft moonlit text, warm coral-sand accents, an animated deep-sea Home wallpaper (waves, reefs, whale, jellyfish), and its matching static Chat wallpaper.",
+  "version": "1.2.0",
+  "author": "Besona",
+  "homepage": "https://github.com/Besona/abyssal-reef",
+  "repository": "https://github.com/Besona/abyssal-reef",
+  "logo": "assets/logo.svg"
+}

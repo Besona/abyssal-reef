@@ -1,0 +1,328 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <!-- Deep eye-friendly midnight ocean gradient seamlessly resolving into #101622 -->
+    <linearGradient id="oceanDepth" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#091323"/>
+      <stop offset="22%" stop-color="#0D1B30"/>
+      <stop offset="52%" stop-color="#0F1828"/>
+      <stop offset="82%" stop-color="#101622"/>
+      <stop offset="100%" stop-color="#101622"/>
+    </linearGradient>
+
+    <!-- Soft moonlit surface sheen (low glare, cool tranquil teal-blue) -->
+    <radialGradient id="moonGlow" cx="55%" cy="-6%" r="60%">
+      <stop offset="0%" stop-color="#8BC4E6" stop-opacity="0.28"/>
+      <stop offset="34%" stop-color="#5B98C4" stop-opacity="0.13"/>
+      <stop offset="70%" stop-color="#25486A" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#101622" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Subtle coral and lagoon ambient glows framing left and right reefs -->
+    <radialGradient id="coralGlowLeft" cx="11%" cy="42%" r="34%">
+      <stop offset="0%" stop-color="#E39B8F" stop-opacity="0.14"/>
+      <stop offset="55%" stop-color="#E2B87A" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#101622" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="coralGlowRight" cx="89%" cy="38%" r="34%">
+      <stop offset="0%" stop-color="#7ACBD4" stop-opacity="0.15"/>
+      <stop offset="55%" stop-color="#6FC2A6" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#101622" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Diffused moonlight caustic rays -->
+    <linearGradient id="rayA" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#9BD0EE" stop-opacity="0.17"/>
+      <stop offset="48%" stop-color="#7ACBD4" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#101622" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="rayB" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#88C9B0" stop-opacity="0.12"/>
+      <stop offset="52%" stop-color="#6AAAD6" stop-opacity="0.03"/>
+      <stop offset="100%" stop-color="#101622" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Multi-layer ocean surface and mid-depth wave gradients -->
+    <linearGradient id="surfBand" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#7BB9E0" stop-opacity="0.18"/>
+      <stop offset="55%" stop-color="#356186" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#101622" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="waveCrestBright" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7BB9E0" stop-opacity="0"/>
+      <stop offset="24%" stop-color="#97C7E6" stop-opacity="0.28"/>
+      <stop offset="55%" stop-color="#7ACBD4" stop-opacity="0.32"/>
+      <stop offset="82%" stop-color="#7BB9E0" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#7BB9E0" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="waveCrestSoft" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6AAAD6" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#7BB9E0" stop-opacity="0.18"/>
+      <stop offset="70%" stop-color="#88C9B0" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#6AAAD6" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="waveRibbon1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1A2F4B" stop-opacity="0.06"/>
+      <stop offset="35%" stop-color="#284B6E" stop-opacity="0.34"/>
+      <stop offset="70%" stop-color="#23566E" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#172A42" stop-opacity="0.06"/>
+    </linearGradient>
+    <linearGradient id="waveRibbon2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#15253B" stop-opacity="0.08"/>
+      <stop offset="50%" stop-color="#1F3E5D" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#15253B" stop-opacity="0.08"/>
+    </linearGradient>
+
+    <!-- Whale body and moonlit rim shading -->
+    <linearGradient id="whaleBody" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2A4A6B"/>
+      <stop offset="55%" stop-color="#1B314C"/>
+      <stop offset="100%" stop-color="#142338"/>
+    </linearGradient>
+    <linearGradient id="whaleBelly" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7BB9E0" stop-opacity="0.04"/>
+      <stop offset="55%" stop-color="#97C7E6" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#7BB9E0" stop-opacity="0.08"/>
+    </linearGradient>
+    <linearGradient id="whaleWake" x1="100%" y1="0%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#97C7E6" stop-opacity="0.24"/>
+      <stop offset="55%" stop-color="#7ACBD4" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#7ACBD4" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Jellyfish translucent glowing bells -->
+    <radialGradient id="jellyCyan" cx="50%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#A5E4EC" stop-opacity="0.58"/>
+      <stop offset="58%" stop-color="#6FC2C9" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#2D6A7B" stop-opacity="0.08"/>
+    </radialGradient>
+    <radialGradient id="jellyCoral" cx="50%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#F0B9AB" stop-opacity="0.52"/>
+      <stop offset="58%" stop-color="#E39B8F" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#8A4B56" stop-opacity="0.07"/>
+    </radialGradient>
+    <radialGradient id="jellyBlue" cx="50%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#B0D8F0" stop-opacity="0.46"/>
+      <stop offset="60%" stop-color="#6AAAD6" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#294D73" stop-opacity="0.06"/>
+    </radialGradient>
+    <radialGradient id="haloCyan" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#7ACBD4" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#7ACBD4" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="haloCoral" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#E39B8F" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#E39B8F" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Tiered reef rock silhouettes -->
+    <linearGradient id="reefBackL" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#17273E" stop-opacity="0.58"/>
+      <stop offset="100%" stop-color="#101622" stop-opacity="0.10"/>
+    </linearGradient>
+    <linearGradient id="reefFrontL" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1C2E47" stop-opacity="0.82"/>
+      <stop offset="100%" stop-color="#101622" stop-opacity="0.22"/>
+    </linearGradient>
+    <linearGradient id="reefBackR" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#16293E" stop-opacity="0.56"/>
+      <stop offset="100%" stop-color="#101622" stop-opacity="0.10"/>
+    </linearGradient>
+    <linearGradient id="reefFrontR" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1A3046" stop-opacity="0.80"/>
+      <stop offset="100%" stop-color="#101622" stop-opacity="0.20"/>
+    </linearGradient>
+
+    <filter id="softBlur" x="-15%" y="-15%" width="130%" height="130%">
+      <feGaussianBlur stdDeviation="16"/>
+    </filter>
+    <filter id="moteGlow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="2.6"/>
+    </filter>
+  </defs>
+
+  <!-- 1. Base midnight ocean backdrop -->
+  <rect width="1600" height="900" fill="url(#oceanDepth)"/>
+  <rect width="1600" height="900" fill="url(#moonGlow)"/>
+  <rect width="1600" height="900" fill="url(#coralGlowLeft)"/>
+  <rect width="1600" height="900" fill="url(#coralGlowRight)"/>
+
+  <!-- 2. Moonlit underwater caustic light shafts (static) -->
+  <g filter="url(#softBlur)">
+    <g opacity="0.90">
+      <polygon points="695,-20 825,-20 655,580 465,580" fill="url(#rayA)"/>
+      <polygon points="880,-20 1015,-20 1185,560 985,560" fill="url(#rayA)"/>
+    </g>
+    <g opacity="0.82">
+      <polygon points="430,-20 535,-20 320,510 185,510" fill="url(#rayB)"/>
+      <polygon points="1075,-20 1180,-20 1405,490 1255,490" fill="url(#rayB)"/>
+    </g>
+  </g>
+
+  <!-- 3. Rich layered water surface ripples and shimmering crests (static) -->
+  <g>
+    <path d="M-120 0 L 1760 0 L 1760 88 Q 1460 54 1160 86 T 560 80 T -120 92 Z" fill="url(#surfBand)"/>
+    <path d="M-120 42 Q 140 18 400 44 T 920 38 T 1440 46 T 1780 34" fill="none" stroke="url(#waveCrestBright)" stroke-width="2.0"/>
+    <path d="M-100 84 Q 180 60 460 86 T 1020 78 T 1580 88 T 1780 76" fill="none" stroke="url(#waveCrestSoft)" stroke-width="1.4"/>
+    <path d="M-100 62 Q 210 88 520 60 T 1140 68 T 1760 56" fill="none" stroke="url(#waveCrestBright)" stroke-width="1.5" opacity="0.72"/>
+    <path d="M-120 124 Q 190 98 500 126 T 1120 116 T 1760 128" fill="none" stroke="url(#waveCrestSoft)" stroke-width="1.2" opacity="0.78"/>
+    <path d="M-80 162 Q 240 138 560 164 T 1180 156 T 1760 166" fill="none" stroke="url(#waveCrestSoft)" stroke-width="1.0" opacity="0.55"/>
+  </g>
+
+  <!-- 4. Distant mid-depth ocean wave swell (behind whale, static) -->
+  <g>
+    <path d="M-140 226 C 180 176, 460 270, 800 222 C 1130 176, 1390 258, 1740 212 L 1740 348 C 1390 384, 1130 302, 800 348 C 460 392, 180 310, -140 356 Z" fill="url(#waveRibbon1)"/>
+    <path d="M-140 226 C 180 176, 460 270, 800 222 C 1130 176, 1390 258, 1740 212" fill="none" stroke="url(#waveCrestSoft)" stroke-width="1.3" opacity="0.65"/>
+  </g>
+
+  <!-- 5. Distant glowing jellyfish #3 (static) -->
+  <g transform="translate(1070, 330)" opacity="0.78">
+    <circle cx="0" cy="4" r="34" fill="url(#haloCyan)"/>
+    <path d="M-18 4 C -18 -14, 18 -14, 18 4 C 12 8, 6 5, 0 8 C -6 5, -12 8, -18 4 Z" fill="url(#jellyBlue)" stroke="#97C7E6" stroke-opacity="0.45" stroke-width="1"/>
+    <path d="M-9 6 C -11 20, -6 32, -10 46 M-2 8 C 1 22, -4 36, 0 54 M6 7 C 9 20, 4 33, 8 47 M12 5 C 15 18, 11 28, 14 40"
+          fill="none" stroke="#8CC3E6" stroke-opacity="0.34" stroke-width="1.1" stroke-linecap="round"/>
+  </g>
+
+  <!-- 6. Majestic Deep-Sea Humpback Whale (static hero pose) -->
+  <g transform="translate(630, 174)" opacity="0.94">
+    <path d="M-95 46 Q -32 34 26 44" fill="none" stroke="url(#whaleWake)" stroke-width="2.2" stroke-linecap="round"/>
+    <path d="M-72 58 Q -22 50 18 54" fill="none" stroke="url(#whaleWake)" stroke-width="1.3" stroke-linecap="round" opacity="0.7"/>
+    <circle cx="-18" cy="36" r="2.2" fill="#97C7E6" fill-opacity="0.40"/>
+    <circle cx="-44" cy="42" r="1.6" fill="#7ACBD4" fill-opacity="0.32"/>
+    <circle cx="-68" cy="34" r="1.3" fill="#97C7E6" fill-opacity="0.24"/>
+
+    <path d="M58 43 C 42 40, 26 36, 12 22 C 6 16, 1 18, 6 28 C 11 36, 16 42, 22 46 C 14 52, 8 60, 4 68 C 0 76, 6 79, 14 72 C 28 60, 44 54, 60 51 Z"
+          fill="url(#whaleBody)" stroke="#7BB9E0" stroke-opacity="0.26" stroke-width="1"/>
+
+    <path d="M52 44
+             C 84 36, 122 25, 162 20
+             C 172 18, 178 14, 184 15
+             C 190 16, 194 20, 206 20
+             C 242 20, 276 26, 306 37
+             C 320 42, 326 48, 322 54
+             C 316 62, 294 69, 262 72
+             C 226 75, 186 73, 148 66
+             C 114 60, 82 54, 52 51 Z"
+          fill="url(#whaleBody)"/>
+
+    <path d="M62 42 C 98 32, 134 23, 172 18 C 182 16, 190 19, 206 20 C 242 20, 276 26, 306 37 C 316 41, 322 46, 322 50"
+          fill="none" stroke="#97C7E6" stroke-opacity="0.38" stroke-width="1.5" stroke-linecap="round"/>
+
+    <path d="M188 67 C 228 73, 272 70, 314 56 C 296 63, 258 66, 212 61 Z" fill="url(#whaleBelly)"/>
+
+    <path d="M216 58 C 204 74, 188 94, 170 107 C 164 111, 160 107, 165 98 C 175 82, 186 68, 195 57 Z"
+          fill="#23405E" stroke="#7BB9E0" stroke-opacity="0.28" stroke-width="1"/>
+  </g>
+
+  <!-- 7. Foreground translucent ocean swell (static) -->
+  <g>
+    <path d="M-140 342 C 210 302, 510 390, 860 340 C 1180 294, 1420 368, 1740 328 L 1740 500 C 1420 526, 1170 456, 860 496 C 520 538, 220 460, -140 496 Z" fill="url(#waveRibbon2)"/>
+    <path d="M-140 342 C 210 302, 510 390, 860 340 C 1180 294, 1420 368, 1740 328" fill="none" stroke="url(#waveCrestSoft)" stroke-width="1.1" opacity="0.45"/>
+  </g>
+
+  <!-- 8. Hero Glowing Jellyfish #1 (left-mid, static) -->
+  <g transform="translate(356, 264)">
+    <circle cx="0" cy="4" r="56" fill="url(#haloCyan)"/>
+    <path d="M-30 6 C -30 -24, 30 -24, 30 6 C 22 12, 14 7, 8 12 C 2 7, -2 7, -8 12 C -14 7, -22 12, -30 6 Z"
+          fill="url(#jellyCyan)" stroke="#9CE2EA" stroke-opacity="0.52" stroke-width="1.2"/>
+    <path d="M-14 5 C -12 -12, -6 -16, 0 -17 C 6 -16, 12 -12, 14 5" fill="none" stroke="#B6ECF2" stroke-opacity="0.28" stroke-width="1"/>
+    <ellipse cx="0" cy="-4" rx="14" ry="7" fill="#9CE2EA" fill-opacity="0.16"/>
+    <path d="M-8 10 C -13 28, -4 44, -10 66 M0 11 C 5 30, -4 48, 2 76 M8 10 C 13 28, 5 46, 11 68"
+          fill="none" stroke="#8DD8E0" stroke-opacity="0.44" stroke-width="2.0" stroke-linecap="round"/>
+    <path d="M-21 8 C -26 26, -18 46, -24 72 M-14 10 C -16 32, -22 54, -16 84 M15 10 C 19 32, 13 54, 19 82 M22 8 C 28 26, 20 44, 25 68"
+          fill="none" stroke="#7ACBD4" stroke-opacity="0.30" stroke-width="1.1" stroke-linecap="round"/>
+  </g>
+
+  <!-- 9. Hero Glowing Jellyfish #2 (right-upper, static) -->
+  <g transform="translate(1218, 212)">
+    <circle cx="0" cy="4" r="48" fill="url(#haloCoral)"/>
+    <path d="M-24 5 C -24 -20, 24 -20, 24 5 C 18 10, 11 6, 6 10 C 1 6, -1 6, -6 10 C -11 6, -18 10, -24 5 Z"
+          fill="url(#jellyCoral)" stroke="#F0B9AB" stroke-opacity="0.50" stroke-width="1.2"/>
+    <ellipse cx="0" cy="-3" rx="11" ry="5.5" fill="#F4C7BA" fill-opacity="0.18"/>
+    <path d="M-6 8 C -10 24, -3 38, -8 58 M0 9 C 4 26, -3 42, 1 66 M7 8 C 11 24, 4 38, 9 56"
+          fill="none" stroke="#E8AA9D" stroke-opacity="0.42" stroke-width="1.8" stroke-linecap="round"/>
+    <path d="M-17 7 C -21 22, -14 38, -19 60 M17 7 C 21 22, 14 38, 19 58"
+          fill="none" stroke="#E2B87A" stroke-opacity="0.28" stroke-width="1.0" stroke-linecap="round"/>
+  </g>
+
+  <!-- 10. Multi-tiered coral reefs framing left and right edges (static) -->
+  <g>
+    <!-- LEFT REEF -->
+    <path d="M-20 215 C 48 242, 92 292, 162 332 C 235 374, 305 408, 378 486 C 425 538, 456 610, 505 700 L -20 700 Z" fill="url(#reefBackL)"/>
+    <path d="M168 358 C 172 332, 208 330, 214 358 Z" fill="#1F344F" fill-opacity="0.72"/>
+    <path d="M236 402 C 242 372, 286 372, 294 406 Z" fill="#1E334C" fill-opacity="0.68"/>
+    <path d="M-20 288 C 44 316, 86 368, 148 408 C 208 446, 266 474, 326 544 C 362 588, 388 648, 424 720 L -20 720 Z" fill="url(#reefFrontL)"/>
+    <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M118 422 C 114 362, 96 312, 68 256
+               M104 356 C 128 322, 148 296, 164 252
+               M90 318 C 70 296, 50 282, 28 272
+               M132 318 C 154 308, 174 300, 192 286
+               M112 388 C 86 366, 62 354, 36 346
+               M146 292 C 142 272, 140 256, 142 238
+               M78 286 C 84 268, 90 254, 98 242"
+            stroke="#E39B8F" stroke-opacity="0.38" stroke-width="4.0"/>
+      <path d="M196 456 C 194 408, 204 370, 224 334
+               M198 416 C 180 392, 168 374, 158 352
+               M202 396 C 222 384, 240 374, 256 360
+               M210 368 C 204 352, 202 338, 202 322"
+            stroke="#E2B87A" stroke-opacity="0.32" stroke-width="2.8"/>
+      <path d="M268 498 C 254 440, 280 390, 260 326 M266 436 C 288 414, 304 396, 314 370"
+            stroke="#6FC2A6" stroke-opacity="0.30" stroke-width="3.2"/>
+      <path d="M298 526 C 292 478, 314 438, 302 392"
+            stroke="#7ACBD4" stroke-opacity="0.24" stroke-width="2.2"/>
+    </g>
+    <path d="M22 396 C 30 364, 78 364, 88 398 Z" fill="#233B57" stroke="#E39B8F" stroke-opacity="0.24" stroke-width="1.3"/>
+    <path d="M142 454 C 150 426, 192 426, 202 458 Z" fill="#203752" stroke="#7BB9E0" stroke-opacity="0.22" stroke-width="1.2"/>
+
+    <!-- RIGHT REEF -->
+    <path d="M1620 198 C 1546 232, 1492 288, 1425 332 C 1356 376, 1286 416, 1222 492 C 1178 546, 1146 616, 1105 700 L 1620 700 Z" fill="url(#reefBackR)"/>
+    <path d="M1384 360 C 1392 332, 1432 332, 1438 362 Z" fill="#1B344D" fill-opacity="0.72"/>
+    <path d="M1620 272 C 1548 308, 1498 362, 1438 402 C 1378 444, 1318 478, 1264 548 C 1228 594, 1204 652, 1172 720 L 1620 720 Z" fill="url(#reefFrontR)"/>
+    <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M1480 412 C 1486 352, 1504 304, 1532 248
+               M1494 348 C 1468 314, 1448 288, 1432 246
+               M1508 310 C 1528 290, 1548 276, 1570 266
+               M1466 310 C 1444 300, 1424 292, 1406 278
+               M1488 380 C 1512 360, 1536 348, 1562 340
+               M1452 284 C 1456 264, 1458 248, 1456 232"
+            stroke="#7ACBD4" stroke-opacity="0.37" stroke-width="4.0"/>
+      <path d="M1396 452 C 1398 406, 1386 368, 1364 330
+               M1392 410 C 1412 388, 1424 370, 1434 348
+               M1386 392 C 1366 380, 1348 370, 1332 358"
+            stroke="#E39B8F" stroke-opacity="0.33" stroke-width="3.0"/>
+      <path d="M1324 494 C 1336 438, 1312 388, 1332 324 M1326 434 C 1304 412, 1290 394, 1280 370"
+            stroke="#6FC2A6" stroke-opacity="0.29" stroke-width="3.0"/>
+      <path d="M1292 522 C 1300 476, 1278 438, 1290 392"
+            stroke="#E2B87A" stroke-opacity="0.23" stroke-width="2.2"/>
+    </g>
+    <path d="M1508 388 C 1516 356, 1566 356, 1574 390 Z" fill="#1E3954" stroke="#7ACBD4" stroke-opacity="0.24" stroke-width="1.3"/>
+    <path d="M1392 458 C 1400 432, 1442 432, 1450 460 Z" fill="#1D364F" stroke="#E2B87A" stroke-opacity="0.22" stroke-width="1.2"/>
+  </g>
+
+  <!-- 11. Subtle static bubbles and bioluminescent plankton motes -->
+  <g fill="none" stroke="#97C7E6" stroke-width="1" opacity="0.55">
+    <circle cx="152" cy="304" r="3.0" stroke-opacity="0.42"/>
+    <circle cx="164" cy="276" r="2.0" stroke-opacity="0.34"/>
+    <circle cx="1442" cy="288" r="2.8" stroke-opacity="0.40"/>
+    <circle cx="1456" cy="256" r="1.8" stroke-opacity="0.32"/>
+  </g>
+  <g fill="none" stroke="#7ACBD4" stroke-width="1" opacity="0.50">
+    <circle cx="242" cy="370" r="2.4" stroke-opacity="0.36"/>
+    <circle cx="1352" cy="356" r="2.2" stroke-opacity="0.34"/>
+    <circle cx="520" cy="232" r="1.9" stroke-opacity="0.30"/>
+  </g>
+
+  <g filter="url(#moteGlow)" opacity="0.72">
+    <circle cx="275" cy="198" r="2.6" fill="#7ACBD4" fill-opacity="0.68"/>
+    <circle cx="670" cy="138" r="2.2" fill="#97C7E6" fill-opacity="0.60"/>
+    <circle cx="1150" cy="156" r="2.5" fill="#88C9B0" fill-opacity="0.62"/>
+    <circle cx="1395" cy="176" r="2.3" fill="#E2B87A" fill-opacity="0.58"/>
+    <circle cx="195" cy="295" r="2.5" fill="#E39B8F" fill-opacity="0.65"/>
+    <circle cx="510" cy="298" r="2.1" fill="#7BB9E0" fill-opacity="0.54"/>
+    <circle cx="945" cy="168" r="2.4" fill="#7ACBD4" fill-opacity="0.62"/>
+    <circle cx="1308" cy="318" r="2.3" fill="#88C9B0" fill-opacity="0.56"/>
+    <circle cx="395" cy="128" r="1.9" fill="#E2B87A" fill-opacity="0.54"/>
+    <circle cx="820" cy="252" r="2.0" fill="#97C7E6" fill-opacity="0.50"/>
+    <circle cx="1125" cy="395" r="2.1" fill="#E39B8F" fill-opacity="0.52"/>
+    <circle cx="1495" cy="285" r="2.4" fill="#7BB9E0" fill-opacity="0.60"/>
+  </g>
+</svg>

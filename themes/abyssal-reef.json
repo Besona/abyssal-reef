@@ -1,0 +1,57 @@
+{
+  "id": "abyssal-reef",
+  "label": "Abyssal Reef",
+  "mode": "dark",
+  "seeds": {
+    "background": "#101622",
+    "foreground": "#CED6E4",
+    "primary": "#6AAAD6",
+    "primaryForeground": "#09131F",
+    "codeForeground": "#97C7E6",
+    "sidebar": "#0C111B",
+    "card": "#172030",
+    "homeGlow": "#6AAAD624",
+    "border": "#7DA2CC2E",
+    "cardBorder": "#8BB0D838",
+    "link": "#7BB9E0",
+    "success": "#6FC2A6",
+    "warning": "#E2B87A",
+    "error": "#E5888A",
+    "sidebarStrong": "#090D16",
+    "cardStrong": "#1C273A",
+    "borderStrong": "#8BB0D852",
+    "cardBorderStrong": "#9BBCE066"
+  },
+  "syntax": {
+    "comment": "#72839E",
+    "punctuation": "#8FA1BD",
+    "property": "#9FC2E3",
+    "deleted": "#E5888A",
+    "inserted": "#74C6A8",
+    "tag": "#E39B8F",
+    "constant": "#E5A982",
+    "number": "#E5A982",
+    "string": "#88C9B0",
+    "attrName": "#D8BC88",
+    "builtin": "#7ACBD4",
+    "operator": "#8AB8D9",
+    "variable": "#CED6E4",
+    "attrValue": "#88C9B0",
+    "keyword": "#99B3E6",
+    "function": "#7ACBD4",
+    "className": "#E2B87A",
+    "regex": "#D9A3C7"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/home-abyssal-reef.svg",
+      "rendering": "auto",
+      "opacity": 0.96
+    },
+    "chat": {
+      "src": "assets/chat-abyssal-reef.svg",
+      "rendering": "auto",
+      "opacity": 0.62
+    }
+  }
+}
